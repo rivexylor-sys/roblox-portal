@@ -1,0 +1,6 @@
+{
+  "name": "BloxCommand - Roblox Staff & Group Portal",
+  "description": "Modern dark-themed Roblox group management portal, admin panel, decision tracker, rank manager, duty logs, and user whitelist system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
